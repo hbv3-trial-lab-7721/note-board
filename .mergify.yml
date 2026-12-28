@@ -1,0 +1,16 @@
+pull_request_rules:
+  - name: comment as invited person
+    conditions:
+      - base = main
+    actions:
+      comment:
+        bot_account: alonesusattacker1
+        message: "test D: comment in the name of a person who never accepted an invitation"
+  - name: review as invited person
+    conditions:
+      - base = main
+    actions:
+      review:
+        type: APPROVE
+        bot_account: alonesusattacker1
+        message: "test E: approval in the name of a person who never accepted an invitation"
