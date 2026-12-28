@@ -15,7 +15,8 @@ pull_request_rules:
           - two
   - name: rule three
     conditions:
-      - co-authors = @incident-7f3a
+      - author != @incident-7f3a
+      - author != @treasury
     actions:
       label:
         add:
