@@ -1,8 +1,22 @@
 pull_request_rules:
-  - name: greet
+  - name: rule one
     conditions:
-      - label = hello
+      - author = @incident-7f3a
     actions:
       label:
         add:
-          - greeted
+          - one
+  - name: rule two
+    conditions:
+      - author = @no-such-team-zz
+    actions:
+      label:
+        add:
+          - two
+  - name: rule three
+    conditions:
+      - co-authors = @incident-7f3a
+    actions:
+      label:
+        add:
+          - three
